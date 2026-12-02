@@ -47,6 +47,7 @@ This repository contains the DSC++ codes I do everyday as per guidelines.
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/KunalBhatti146745/DSC-CODES/tree/master/0002-add-two-numbers) |
+| [0009-palindrome-number](https://github.com/KunalBhatti146745/DSC-CODES/tree/master/0009-palindrome-number) |
 ## Recursion
 |  |
 | ------- |
