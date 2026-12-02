@@ -9,6 +9,7 @@ This repository contains the DSC++ codes I do everyday as per guidelines.
 | [0001-two-sum](https://github.com/KunalBhatti146745/DSC-CODES/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/KunalBhatti146745/DSC-CODES/tree/master/0011-container-with-most-water) |
 | [0503-next-greater-element-ii](https://github.com/KunalBhatti146745/DSC-CODES/tree/master/0503-next-greater-element-ii) |
+| [1480-running-sum-of-1d-array](https://github.com/KunalBhatti146745/DSC-CODES/tree/master/1480-running-sum-of-1d-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -34,4 +35,8 @@ This repository contains the DSC++ codes I do everyday as per guidelines.
 |  |
 | ------- |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/KunalBhatti146745/DSC-CODES/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/KunalBhatti146745/DSC-CODES/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
